@@ -1,11 +1,11 @@
 {
-    "version":  "1.4.2",
-    "notes":  "Zenitra ERP v1.4.2: Fixed print layout and configurator table overflow bug preventing the Total summary row from being hidden or overlapped by Amount in Words, optimized table spacer row collapse, and balanced print page margins.",
-    "pub_date":  "2026-11-21T19:11:04Z",
+    "version":  "1.4.3",
+    "notes":  "Zenitra ERP v1.4.3: Added 95% zoom preset, Radix device deletion confirmation modal in Fleet Control, sidebar UI cleanup, and cloud-readiness architecture updates.",
+    "pub_date":  "2026-12-08T16:13:30Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQUl3WFU4Ynh4S2tBSElYdmQ2UkM1UlF0aVlvSFluUDQ0UVBqd1FTUGVZOFMwZEhRanBIZHNuZnJhTUx5Y2xPcTNrYVdqaXJQMmdNQ2dkQ0xnTVdaTmY3VXdpSDlVOGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Mjg4MjY0CWZpbGU6WmVuaXRyYSBFUlBfMS40LjJfeDY0LXNldHVwLmV4ZQpYSjBqYnZhZVRXUnNic3VPYnEvOEN3V3NhUnNnVzNHYjg4b1VTY0xCNTVtdDFsaHgwWXhWMk1aQjRELzErdmpuRy9aclY5MDE3bXJKV1NDVFRZZnpDZz09Cg==",
-                                             "url":  "https://github.com/LORDWIZARDYT/zenitra-releases/releases/download/v1.4.2/Zenitra.ERP_1.4.2_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQUl3WFU4Ynh4S2pqZE1VS1d6dGlsQlM2dHZkMjFJNkdzVFJzSmtBY2VxOTBCTEp4Lzd1dmNyMzFFMGtXZmJiczNjQWFDMjY2NFNYa0lXQVhxOGdUQ29QbHU0MWsxZFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2NDEwCWZpbGU6WmVuaXRyYSBFUlBfMS40LjNfeDY0LXNldHVwLmV4ZQpYaC9WYTBEZHFNS1I1Wkk0SGpsRll0ZUdDRnFmaEY2UW9ObkdhZzM5RmZ5QVk0YWxqWmhINWQzVzIxRW9kdURXdWxWNmJZNlFraHp1bFRVMndhVm1BQT09Cg==",
+                                             "url":  "https://github.com/LORDWIZARDYT/zenitra-releases/releases/download/v1.4.3/Zenitra.ERP_1.4.3_x64-setup.exe"
                                          }
                   }
 }
