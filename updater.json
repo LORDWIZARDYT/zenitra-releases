@@ -1,11 +1,11 @@
 {
-    "version":  "1.4.3",
-    "notes":  "Zenitra ERP v1.4.3: Added 95% zoom preset, Radix device deletion confirmation modal in Fleet Control, sidebar UI cleanup, and cloud-readiness architecture updates.",
-    "pub_date":  "2026-12-09T14:14:38Z",
+    "version":  "1.4.4",
+    "notes":  "Zenitra ERP v1.4.4: Improved Company Creation Wizard with red validation, prefix auto-fix, live error clearing \u0026 optional voucher series defaults; preserved custom invoice/challan numbering; cleared remembered login username on logout; fixed Purchase page blank screen, GST% autofill, and RBAC permission checks.",
+    "pub_date":  "2026-12-09T15:46:54Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQUl3WFU4Ynh4S29FWW9Lb2JtRHd2T3VlSEs0TVZ2WEhmamNkWHN4VmZhcmgyMkRUOEdud3Z2a1c0UkhVS1MxdDMwZFJhK2d0VEtTZEFTei8wWnVKZjFwbmhXWmg5ckFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1Njc4CWZpbGU6WmVuaXRyYSBFUlBfMS40LjNfeDY0LXNldHVwLmV4ZQp2M0FPMmlOVHZpaUtDMVA2N09VMUN4RWRVRkxRZlo2Q0NpdWtTZ3RnQjBZOFdSTG4vTXNJSWJYQUtpVDRjcW43UlAxcjJUQVdnQzVWRnRYR2hpaG1EZz09Cg==",
-                                             "url":  "https://github.com/LORDWIZARDYT/zenitra-releases/releases/download/v1.4.3/Zenitra.ERP_1.4.3_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQUl3WFU4Ynh4S3YrM3pLWjcxdVliMGNXUEMyVS9yOEhFaGlEbGhUYldwTXNaZTVKZ0lvbjBrT3JmYlU0cFVWQVFPZ2dYNXplcllzdmt3SnlRVVhQRmZFS1hTU29BQkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODMxMjE0CWZpbGU6WmVuaXRyYSBFUlBfMS40LjRfeDY0LXNldHVwLmV4ZQp0SFVxaC9SdEdRQXVuOEtRb0xIcGVmc2J6YjA3eUVrcFkxQmUyWUd1cElTSUhEbmFweTdLN2NHdUpSblQ3SDVUWnJQWGNqWHZBWm1nZmZFd212NkNDUT09Cg==",
+                                             "url":  "https://github.com/LORDWIZARDYT/zenitra-releases/releases/download/v1.4.4/Zenitra.ERP_1.4.4_x64-setup.exe"
                                          }
                   }
 }
