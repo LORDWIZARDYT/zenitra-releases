@@ -1,10 +1,10 @@
 {
     "version":  "1.4.3",
     "notes":  "Zenitra ERP v1.4.3: Added 95% zoom preset, Radix device deletion confirmation modal in Fleet Control, sidebar UI cleanup, and cloud-readiness architecture updates.",
-    "pub_date":  "2026-12-08T16:13:30Z",
+    "pub_date":  "2026-12-09T14:14:38Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQUl3WFU4Ynh4S2pqZE1VS1d6dGlsQlM2dHZkMjFJNkdzVFJzSmtBY2VxOTBCTEp4Lzd1dmNyMzFFMGtXZmJiczNjQWFDMjY2NFNYa0lXQVhxOGdUQ29QbHU0MWsxZFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2NDEwCWZpbGU6WmVuaXRyYSBFUlBfMS40LjNfeDY0LXNldHVwLmV4ZQpYaC9WYTBEZHFNS1I1Wkk0SGpsRll0ZUdDRnFmaEY2UW9ObkdhZzM5RmZ5QVk0YWxqWmhINWQzVzIxRW9kdURXdWxWNmJZNlFraHp1bFRVMndhVm1BQT09Cg==",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQUl3WFU4Ynh4S29FWW9Lb2JtRHd2T3VlSEs0TVZ2WEhmamNkWHN4VmZhcmgyMkRUOEdud3Z2a1c0UkhVS1MxdDMwZFJhK2d0VEtTZEFTei8wWnVKZjFwbmhXWmg5ckFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1Njc4CWZpbGU6WmVuaXRyYSBFUlBfMS40LjNfeDY0LXNldHVwLmV4ZQp2M0FPMmlOVHZpaUtDMVA2N09VMUN4RWRVRkxRZlo2Q0NpdWtTZ3RnQjBZOFdSTG4vTXNJSWJYQUtpVDRjcW43UlAxcjJUQVdnQzVWRnRYR2hpaG1EZz09Cg==",
                                              "url":  "https://github.com/LORDWIZARDYT/zenitra-releases/releases/download/v1.4.3/Zenitra.ERP_1.4.3_x64-setup.exe"
                                          }
                   }
